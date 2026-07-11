@@ -105,18 +105,23 @@
 
 <p align="center">
 
+<a href="mailto:devsaren040210@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/_thefuture.dev/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
 <a href="https://github.com/Wizardcoder12">
-<img src="https://skillicons.dev/icons?i=github"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </p>
 
----
+<p align="center">
 
-<div align="center">
+📧 <strong>Email:</strong> devsaren040210@gmail.com <br>
+📷 <strong>Instagram:</strong> @_thefuture.dev
 
-## 💡 Quote
-
-*"Learn. Practice. Build. Secure."*
-
-</div>
+</p>
