@@ -77,7 +77,7 @@
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Wizardcoder12&theme=github-dark"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Wizardcoder12&theme=github-dark" alt="Contribution Graph"/>
 
 </p>
 
